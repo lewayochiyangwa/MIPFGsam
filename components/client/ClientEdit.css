@@ -1,0 +1,149 @@
+/* Premium compact tab styling for ClientEdit */
+.transactions-container .react-tabs {
+	margin-top: 0;
+}
+
+.transactions-container .react-tabs__tab-list {
+  display: flex;
+  gap: 8px;
+  padding: 0; /* normalize padding to tabstrip only */
+  margin: 0 0 8px 0;
+  border-bottom: 1px solid rgba(79, 70, 229, 0.06);
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(249,250,255,0.98));
+  overflow: visible;
+}
+
+.transactions-container .react-tabs__tab {
+	flex: 0 0 auto;
+	padding: 6px 10px;
+	margin: 0;
+	font-size: 12px; /* reduced font to fit more tabs */
+	font-weight: 600;
+	color: #374151;
+	text-transform: none; /* keep normal casing for readability */
+	letter-spacing: 0.2px;
+	border-radius: 6px;
+	background: transparent;
+	transition: all 200ms ease;
+	min-width: 90px;
+	text-align: center;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.transactions-container .react-tabs__tab:hover:not(.react-tabs__tab--disabled) {
+	background-color: rgba(99,102,241,0.06);
+	color: #111827;
+}
+
+.transactions-container .react-tabs__tab--selected {
+	background: linear-gradient(180deg, #ffffff, #f7f8ff);
+	color: #0f172a;
+	box-shadow: 0 1px 0 rgba(79,70,229,0.12) inset, 0 3px 10px rgba(15,23,42,0.04);
+	position: relative; /* allow pseudo underline without affecting layout */
+}
+
+/* simulate underline without changing layout (prevents shifting) */
+.transactions-container .react-tabs__tab--selected::after {
+	content: '';
+	position: absolute;
+	left: 10%;
+	right: 10%;
+	bottom: -3px; /* sits just below the tab */
+	height: 3px;
+	background: #4f46e5;
+	border-radius: 2px;
+}
+
+
+
+/* Tabs wrapper and scroll controls */
+.tabs-wrapper {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+.tabstrip {
+	display: flex;
+	gap: 8px;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	padding: 6px 44px; /* leave room for buttons */
+}
+
+/* hide native scrollbar but keep scrolling */
+.tabstrip::-webkit-scrollbar {
+	display: none;
+}
+.tabstrip {
+	-ms-overflow-style: none; /* IE and Edge */
+	scrollbar-width: none; /* Firefox */
+}
+
+.tab-scroll-btn {
+
+	position: absolute;
+	top: 12px;
+	width: 30px;           /* slightly larger */
+	height: 30px;          /* slightly larger */
+	border-radius: 10px;
+	border: 1.5px solid #4f46e5;   /* blue border */
+	background: hsl(243, 68%, 58%);           /* solid blue background */
+	color: white;                  /* white arrow */
+	font-size: 18px;               /* bigger arrow */
+	font-weight: bold;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	z-index: 10;
+	transition: all 200ms ease;
+	box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
+}
+
+
+
+
+.tab-scroll-btn:hover:not(:disabled) {
+	background: rgba(15,23,42,0.12);
+}
+
+.tab-scroll-btn.left { left: 0px; }
+.tab-scroll-btn.right { right: 6px; }
+
+.tab-scroll-btn:disabled { opacity: 0.35; cursor: default; }
+
+/* responsive tweaks */
+@media (max-width: 900px) {
+	.transactions-container .react-tabs__tab { font-size: 11px; padding: 6px 8px; min-width: 80px; }
+	.transactions-container .react-tabs__tab-list { gap: 6px; padding: 4px 6px; }
+}
+
+@media (max-width: 480px) {
+	.transactions-container .react-tabs__tab { font-size: 10px; padding: 6px 6px; min-width: 70px; }
+	.transactions-container .react-tabs__tab-list { gap: 4px; padding: 4px; }
+}
+
+/* Inline-row specifically for ClientEdit form fields to avoid colliding with generic .row rules */
+.inline-row {
+	display: flex;
+	flex-direction: row;
+	gap: 12px;
+	align-items: stretch;
+	width: 100%;
+}
+
+.inline-row > * {
+	flex: 1 1 0%;
+	min-width: 0; /* allow children to shrink properly */
+}
+
+@media (max-width: 720px) {
+	.inline-row {
+		flex-direction: column;
+		gap: 10px;
+	}
+}
+

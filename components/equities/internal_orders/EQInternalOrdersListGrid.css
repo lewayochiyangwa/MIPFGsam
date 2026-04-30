@@ -1,0 +1,20 @@
+/* Change the icon color to blue (or any color) */
+.edit-button .dx-icon {
+      color: #ffc107 !important; /* Material Amber */
+
+}
+.add-button .dx-icon {
+  color: #007bff !important; /* Material Blue */
+}
+
+.refresh-button .dx-icon {
+  color: #17a2b8 !important; /* Material Teal */
+}
+
+.revert-button .dx-icon {
+  color: #dc3545 !important; /* Material Red */
+}
+.check-button .dx-icon {
+
+    color: #28a745 !important; /* Material Green */
+}

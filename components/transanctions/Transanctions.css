@@ -1,0 +1,136 @@
+/* Transactions Container */
+.transactions-container {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Split Pane Wrapper */
+.split-pane-wrapper {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Left Pane Grid */
+.left-pane-grid {
+  width: 100%;
+  height: 100%;
+  min-height: 0; /* allow children to shrink inside flex parents */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.left-pane-grid #dataGridCounterSearch {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+/* Make the Card fill the left pane and make its content area scrollable
+   so the DevExtreme grid can scroll internally while the card stays full-height */
+.left-pane-grid .shadow-lg {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CardContent uses Tailwind spacing class `space-y-4` in markup; target it
+   to become the scrollable area inside the card */
+.left-pane-grid .shadow-lg .space-y-4 {
+  flex: 1 1 0%;
+  min-height: 0; /* critical for flex children to allow overflow */
+  overflow: auto;
+}
+
+/* Allow the grid to be wider than its container to enable horizontal scrolling */
+.left-pane-grid .space-y-4 #dataGridCounterSearch {
+ /* min-width: 900px; *//* adjust to your expected columns */
+}
+
+/* Right Pane Sections */
+.right-pane-section {
+  padding: 15px;
+  border-bottom: 1px solid #e0e0e0;
+  overflow-y: auto;
+}
+
+.section-title {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #2196F3;
+}
+
+/* Transaction Details Scroll */
+.transaction-details-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.transaction-details-scroll > div {
+  flex-shrink: 0;
+}
+
+/* Filter Options Scroll */
+.filter-options-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.filter-options-scroll .row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 0;
+  flex-shrink: 0;
+}
+
+/* Resizer */
+.Resizer {
+  background: #000;
+  opacity: 0.2;
+  z-index: 1;
+  box-sizing: border-box;
+  background-clip: padding-box;
+}
+
+.Resizer:hover {
+  transition: all 0.2s ease;
+}
+
+.Resizer.vertical {
+  width: 11px;
+  margin: 0 -5px;
+  border-left: 5px solid rgba(255, 255, 255, 0);
+  border-right: 5px solid rgba(255, 255, 255, 0);
+  cursor: col-resize;
+}
+
+.Resizer.vertical:hover {
+  border-left: 5px solid rgba(0, 0, 0, 0.5);
+  border-right: 5px solid rgba(0, 0, 0, 0.5);
+}
+
+.card-divider3 {
+  background: linear-gradient(90deg, #f3f4f6 0%, #e5e7eb 100%);
+  padding:'3px 10px';
+  font-weight:'bold';
+  font-size:'12px';
+  border-top:'1px solid #8a94a0';
+  border-bottom:'1px solid #8a94a0';
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+

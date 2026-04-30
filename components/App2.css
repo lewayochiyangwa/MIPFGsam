@@ -1,0 +1,433 @@
+* {
+  box-sizing: border-box;
+}
+
+/* ===== PREMIUM ENTERPRISE TABS STYLING ===== */
+
+/* Tabs Container */
+.react-tabs {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* ensure tabs sit flush to the container */
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* Tab List - Modern Clean Design */
+.react-tabs__tab-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-bottom: 2px solid #e0e7ff;
+  /* remove any extra gaps around the tab list */
+  margin-top: 0;
+  padding-top: 0;
+  margin-bottom: 0;
+  background: linear-gradient(to bottom, #f9fafb, #ffffff);
+  gap: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+  border-radius: 8px 8px 0 0;
+}
+
+/* Individual Tab Styling */
+.react-tabs__tab {
+  flex: 1;
+  padding: 16px 24px;
+  margin: 0;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  border-bottom: 3px solid transparent;
+  text-align: center;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Tab Hover State */
+.react-tabs__tab:hover:not(.react-tabs__tab--disabled) {
+  background-color: #f3f4f6;
+  color: #374151;
+  border-bottom-color: #d1d5db;
+}
+
+/* Active Tab Styling - Premium Look */
+.react-tabs__tab--selected {
+  color: #1f2937;
+  background: linear-gradient(to bottom, #ffffff, #f0f4ff);
+  border-bottom-color: #4f46e5;
+  font-weight: 700;
+  box-shadow: inset 0 -3px 0 rgba(79, 70, 229, 0.3);
+}
+
+/* Disabled Tab Styling */
+.react-tabs__tab--disabled {
+  cursor: not-allowed;
+  color: #d1d5db;
+  opacity: 0.6;
+}
+
+.react-tabs__tab--disabled:hover {
+  background-color: transparent;
+  border-bottom-color: transparent;
+}
+
+/* Tab Panel Container */
+.react-tabs__tab-panel {
+  display: none;
+  /* tighten spacing between tab list and panel */
+  padding: 6px 18px 10px 28px;
+  margin-top: 0;
+  background: #ffffff;
+  border-radius: 0 0 8px 8px;
+  animation: fadeInPanel 0.3s ease-in-out;
+  min-height: auto;
+}
+
+/* Active Tab Panel */
+.react-tabs__tab-panel--selected {
+  display: block;
+}
+
+/* Fade In Animation for Panels */
+@keyframes fadeInPanel {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== MODULES GRID STYLING ===== */
+
+/* Modules Row Container */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: -10px;
+  margin-top: -20px;
+  padding: 8px;
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Column - Module Tile */
+.column {
+  flex: 0 0 auto;
+  width: auto;
+  padding: 4px 5px;
+  height: auto;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+/* Column Hover State */
+.column:not(.vertical-line):hover {
+  background-color: #ede9fe;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(79, 70, 229, 0.15);
+  border-radius: 8px;
+}
+
+/* Icon Container and Text */
+.icon-container,
+.column p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.column p {
+  font-size: 9px;
+  font-weight: 600;
+  color: #374151;
+  text-align: center;
+  letter-spacing: 0.2px;
+  line-height: 1.2;
+  transition: color 0.3s ease;
+  max-width: 56px;
+  word-break: break-word;
+}
+
+.column:hover p {
+  color: #4f46e5;
+}
+
+/* Icon Styling */
+.icon {
+  font-size: 24px;
+  color: #4f46e5;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.1));
+}
+
+.column:hover .icon {
+  font-size: 28px;
+  color: #6366f1;
+  filter: drop-shadow(0 4px 8px rgba(79, 70, 229, 0.2));
+}
+
+/* Vertical Line Divider */
+.vertical-line {
+  flex: 0 0 auto;
+  width: 2px;
+  height: 42px;
+  background: linear-gradient(to bottom, transparent, #d1d5db, transparent);
+  border: none;
+  margin: 0 8px;
+  cursor: default;
+  border-radius: 1px;
+}
+
+.vertical-line:hover {
+  background: linear-gradient(to bottom, transparent, #d1d5db, transparent);
+  transform: none;
+  box-shadow: none;
+}
+
+/* Horizontal Line */
+.horizontal-line {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #e5e7eb, transparent);
+  border: none;
+  margin: 10px 0;
+  opacity: 1;
+}
+
+/* Nested Tabs - Reduced Height */
+.nested-tabs {
+ /* max-height: 100px;
+  overflow-y: auto;*/
+}
+
+.nested-tabs .react-tabs {
+  height: 80%;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 1024px) {
+  .react-tabs__tab {
+    padding: 14px 18px;
+    font-size: 13px;
+  }
+
+  .react-tabs__tab-panel {
+    padding: 20px;
+    min-height: 280px;
+  }
+
+  .column {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .react-tabs__tab {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+
+  .react-tabs__tab-panel {
+    padding: 16px;
+    min-height: 240px;
+  }
+
+  .row {
+    gap: 8px;
+    padding: 6px;
+  }
+
+  .column {
+    padding: 8px;
+  }
+
+  .icon {
+    font-size: 28px;
+  }
+
+  .column:hover .icon {
+    font-size: 32px;
+  }
+
+  .column p {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .react-tabs__tab {
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+
+  .react-tabs__tab-panel {
+    padding: 12px;
+    min-height: 200px;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .column {
+    width: 100%;
+    padding: 6px;
+  }
+
+  .icon {
+    font-size: 24px;
+  }
+
+  .column:hover .icon {
+    font-size: 28px;
+  }
+
+  .vertical-line {
+    width: 100%;
+    height: 1px;
+    margin: 4px 0;
+  }
+}
+
+/* -------------------------------------------------
+   2. Dropdown portal styling
+   ------------------------------------------------- */
+.dropdown-portal {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+  min-width: 220px;
+  padding: 12px;
+  animation: popIn 0.18s ease-out;
+}
+
+.dropdown-content h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.dropdown-content ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown-content li {
+  padding: 6px 0;
+  font-size: 13px;
+  color: #4b5563;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+.dropdown-content li:hover {
+  color: #4f46e5;
+  background-color: #f3f4f6;
+  font-weight: 500;
+}
+
+/* ===== MODULE ACTIVE STATE ===== */
+.column.module-active {
+  background: linear-gradient(135deg, #eef2ff 0%, #f0f4ff 100%);
+  border-radius: 8px;
+  border: 2px solid #4f46e5;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.15);
+  transform: scale(1.02);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.column.module-active p {
+  color: #4f46e5;
+  font-weight: 700;
+}
+
+.column.module-active .icon-container {
+  filter: brightness(0) saturate(100%) invert(33%) sepia(85%) saturate(700%) hue-rotate(242deg);
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ===== RIBBON GROUP (Office-style huddle) ===== */
+.ribbon-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 4px 6px 0 6px;
+  background: linear-gradient(to bottom, #fafafa, #f3f4f6);
+  position: relative;
+  gap: 0;
+  flex-shrink: 0;
+}
+
+.ribbon-group-items {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2px;
+}
+
+.ribbon-group-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 2px 4px;
+  margin-top: 2px;
+  border-top: 1px solid #e5e7eb;
+  width: 100%;
+  text-align: center;
+}
+
+.ribbon-group .column {
+  padding: 4px 5px;
+}
+
+.ribbon-group .column p {
+  font-size: 9px;
+}

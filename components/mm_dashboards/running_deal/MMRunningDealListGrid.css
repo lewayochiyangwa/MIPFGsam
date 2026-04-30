@@ -1,0 +1,178 @@
+
+
+
+/* Orders Container - Flush against Tab Panel borders */
+.orders-container {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.split-pane-wrapper {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Left Panel Grid Container */
+.left-pane-grid {
+  width: 100%;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.left-pane-grid #dataGridCounterSearch {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+/* Remove default margins from tabs in Orders */
+.orders-container .react-tabs {
+  margin: 0;
+  padding: 0;
+}
+
+.orders-container .react-tabs__tab-panel {
+  margin: 0;
+  padding: 0;
+}
+
+.Resizer {
+    background: #000;
+    opacity: 0.2;
+    z-index: 1;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    -moz-background-clip: padding;
+    -webkit-background-clip: padding;
+    background-clip: padding-box;
+}.Resizer:hover {
+    -webkit-transition: all 2s ease;
+    transition: all 2s ease;
+}
+
+.Resizer.horizontal {
+    height: 11px;
+    margin: -5px 0;
+    border-top: 5px solid rgba(255, 255, 255, 0);
+    border-bottom: 5px solid rgba(255, 255, 255, 0);
+    cursor: row-resize;
+    width: 100%;
+}
+
+.Resizer.horizontal:hover {
+    border-top: 5px solid rgba(0, 0, 0, 0.5);
+    border-bottom: 5px solid rgba(0, 0, 0, 0.5);
+}
+
+.Resizer.vertical {
+    width: 11px;
+    margin: 0 -5px;
+    border-left: 5px solid rgba(255, 255, 255, 0);
+    border-right: 5px solid rgba(255, 255, 255, 0);
+    cursor: col-resize;
+}
+
+.Resizer.vertical:hover {
+    border-left: 5px solid rgba(0, 0, 0, 0.5);
+    border-right: 5px solid rgba(0, 0, 0, 0.5);
+}
+.Resizer.disabled {
+    cursor: not-allowed;
+}
+.Resizer.disabled:hover {
+    border-color: transparent;
+}
+
+.labelsdivs{
+display:flex;
+justify-content:space-between;
+    width: 13em;
+}
+
+.left {
+    width: 20%;
+    float:left;
+    /*border:1px solid #444;*/
+    min-height:15px;
+    margin-right: 10px;
+}
+
+.clear {
+    clear:both;
+}
+
+.cont {
+   /* border: 1px solid #ddd;*/
+    margin: -10px 0;
+    padding: 12px;
+}
+
+.contalt{
+    margin: -20px 0;
+    padding: 15px;
+
+}
+.leftalt {
+    width: 10%;
+    float:left;
+    margin-left: 25px;
+
+    min-height:15px;
+    margin-right: 10px;
+}
+
+#bigger {
+    height: 45px;
+}
+.orderlabelname{
+    color: gray;
+}
+
+/* Card Divider Styling */
+.card-divider {
+  background: linear-gradient(90deg, #f3f4f6 0%, #e5e7eb 100%);
+  border-left: 4px solid #4f46e5;
+  padding: 12px 10px;
+  margin: 5px 0 12px 0;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.card-divider2 {
+  background: linear-gradient(90deg, #f3f4f6 0%, #e5e7eb 100%);
+  border-left: 4px solid #4f46e5;
+  padding: 12px 10px;
+  margin: -20px 0 12px 0;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.modal-header.warning {
+  background: linear-gradient(135deg, #ff6b6b, #ff4757, #ff3838);
+  background: linear-gradient(135deg, #ff0000, #cc0000, #990000); /* Darker red gradient */
+}
+
+/* Or create a reusable warning gradient class */
+.gradient-warning {
+  background: linear-gradient(135deg, #ff6b6b, #ff4757, #ff3838) !important;
+}

@@ -1,0 +1,53 @@
+/* Transactions Container */
+.transactions-container {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* Reduced spacing between elements */
+}
+
+/* Grid Full Width */
+.transactions-grid-full {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.transactions-grid-full #dataGridCounterSearch {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+/* Remove default margins from tabs */
+.transactions-container .react-tabs {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.transactions-container .react-tabs__tab-panel {
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.transactions-container .react-tabs__tab-panel--selected {
+  display: flex;
+}
+
+/* Ensure card fits well */
+.transactions-container .col-span-4 {
+  width: 100%;
+}

@@ -1,0 +1,4 @@
+.shadow-lg { 
+    width: 100%;
+    /* If the Card is limiting width, this is usually the culprit */
+}
